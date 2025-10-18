@@ -1,0 +1,14 @@
+d:\Refund\Calculator\Calculator\bin\Debug\net9.0\Calculator.exe
+d:\Refund\Calculator\Calculator\bin\Debug\net9.0\Calculator.deps.json
+d:\Refund\Calculator\Calculator\bin\Debug\net9.0\Calculator.runtimeconfig.json
+d:\Refund\Calculator\Calculator\bin\Debug\net9.0\Calculator.dll
+d:\Refund\Calculator\Calculator\bin\Debug\net9.0\Calculator.pdb
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.AssemblyInfoInputs.cache
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.AssemblyInfo.cs
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.csproj.CoreCompileInputs.cache
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.dll
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\refint\Calculator.dll
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.pdb
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\Calculator.genruntimeconfig.cache
+d:\Refund\Calculator\Calculator\obj\Debug\net9.0\ref\Calculator.dll
